@@ -14,3 +14,6 @@ id = "f477368c83704ec5b515c40e383ff3db"
 [[kv_namespaces]]
 binding = "c"
 id = "f477368c83704ec5b515c40e383ff3db"
+
+[observability]
+enabled = true
