@@ -1,5 +1,5 @@
 name = "cfnew-home"
-main = "少年你相信光吗"
+main = "worker.js"
 compatibility_date = "2026-01-20"
 workers_dev = true
 keep_vars = true
@@ -14,7 +14,3 @@ id = "f477368c83704ec5b515c40e383ff3db"
 [[kv_namespaces]]
 binding = "c"
 id = "f477368c83704ec5b515c40e383ff3db"
-
-[[rules]]
-type = "ESModule"
-globs = ["少年你相信光吗"]
